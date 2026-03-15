@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-00f5a0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
-![Made With](https://img.shields.io/badge/Made%20With-❤️-red?style=for-the-badge)
+
 
 <br/>
 
